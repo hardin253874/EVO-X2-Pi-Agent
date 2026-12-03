@@ -1,8 +1,8 @@
 # Terms of Service
 
-**App:** EVO-X2-Pi (the "App") — a Discord app whose source code lives in this repository
-**Operator:** Hardin, an individual developer (GitHub: [hardin253874](https://github.com/hardin253874))
-**Effective date:** 3 December 2026
+- **App:** EVO-X2-Pi (the "App") — a Discord app whose source code lives in this repository
+- **Operator:** Hardin, an individual developer (GitHub: [hardin253874](https://github.com/hardin253874))
+- **Effective date:** 3 December 2026
 
 These terms are an agreement between you and the operator of the App. By adding the App to a Discord server or interacting with it, you agree to them. If you do not agree, do not use the App.
 

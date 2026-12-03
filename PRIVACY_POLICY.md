@@ -1,8 +1,8 @@
 # Privacy Policy
 
-**App:** EVO-X2-Pi (the "App") — a Discord app whose source code lives in this repository
-**Operator:** Hardin, an individual developer (GitHub: [hardin253874](https://github.com/hardin253874))
-**Effective date:** 3 December 2026
+- **App:** EVO-X2-Pi (the "App") — a Discord app whose source code lives in this repository
+- **Operator:** Hardin, an individual developer (GitHub: [hardin253874](https://github.com/hardin253874))
+- **Effective date:** 3 December 2026
 
 This policy explains what information the App handles when you use it on Discord, why, and what choices you have. By using the App, or by adding it to a Discord server, you agree to this policy. If you do not agree, please do not use the App and remove it from your server.
 
